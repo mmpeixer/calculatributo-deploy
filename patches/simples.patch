@@ -1,0 +1,12 @@
+diff --git a/pom.xml b/pom.xml
+index da9d9fa..db576ac 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -14,6 +14,7 @@
+ 	<description>Cálculo dos tributos da Reforma Tributária sobre o Consumo - Simples Nacional</description>
+ 	<properties>
+ 		<java.version>25</java.version>
++		<opentelemetry.version>1.67.0</opentelemetry.version>
+ 		<maven.compiler.source>25</maven.compiler.source>
+ 		<maven.compiler.target>25</maven.compiler.target>
+ 		<openapi.version>3.2.0</openapi.version>

@@ -1,0 +1,140 @@
+{
+  "intendedRepository": "https://github.com/mmpeixer/calculatributo-deploy",
+  "branch": "main",
+  "published": false,
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "c511acce59d914b75520eb763f1c0d8931a52f37c8b906fc38252ec8038ed6b5",
+      "bytes": 118
+    },
+    {
+      "path": ".env.example",
+      "sha256": "e4fa74c12bdcfc7aa0806462995c1ff686b0cf4a126a160b142a6aabf4ca7675",
+      "bytes": 156
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+      "bytes": 19
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "97cd72459eb2f9992ba577e2f4c4b86198bd761a3a58f03d8a5391a61b723bb6",
+      "bytes": 133
+    },
+    {
+      "path": "adapter/package-lock.json",
+      "sha256": "be743d944f009a37fc026a532d524f81d50cc53bfa1abc0597b680d6574ce0ad",
+      "bytes": 34340
+    },
+    {
+      "path": "adapter/package.json",
+      "sha256": "c4a6dea210d678062286f02add28a9de7d0c114a885cf85a09ea8d1ef3f878b5",
+      "bytes": 294
+    },
+    {
+      "path": "adapter/server/app.ts",
+      "sha256": "a7e333712f7ffc328e2539028c8517c8879a3f49775ce46a0f7f6ee14300c4a7",
+      "bytes": 11244
+    },
+    {
+      "path": "adapter/server/catalog.ts",
+      "sha256": "6fdcc856be72b8e477ad371bf7d420ba81b5d7f1856880390943ec9fdafb46c3",
+      "bytes": 6054
+    },
+    {
+      "path": "adapter/server/index.ts",
+      "sha256": "7723515bbf58fcc818ea65dcd8171e3c06e906867e5e9de82065a0c7233d147e",
+      "bytes": 1170
+    },
+    {
+      "path": "adapter/server/limits.ts",
+      "sha256": "211a477ea32a1a343d8c8336d74435b677943f75c65692f49aae480d43235278",
+      "bytes": 838
+    },
+    {
+      "path": "adapter/server/validation.ts",
+      "sha256": "8e4ab5dfc7b00c2e94d85387fc6273a3504bb5a090c88f77405d335a07de821b",
+      "bytes": 4646
+    },
+    {
+      "path": "adapter/src/lib/result.ts",
+      "sha256": "b2c251476e3dc3be1962ce72a8ca5dae3dda13bc985dca899fea5700df53920c",
+      "bytes": 2177
+    },
+    {
+      "path": "build-engines.py",
+      "sha256": "844caa2f2bec6eaa01b82188ba62b8030d85bb2adf9d2c696b154e3347795e15",
+      "bytes": 3143
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "acc5fd09c17054fdc6c0ae3a3d92d55cc2cb271ccb696e25d2a324203cc1d28d",
+      "bytes": 1976
+    },
+    {
+      "path": "notices/README.md",
+      "sha256": "4451f421fba3e4fdbe574401c1adf53d52d94d45ca05410192f48de92cbefa36",
+      "bytes": 778
+    },
+    {
+      "path": "notices/receita-regular-LICENSE",
+      "sha256": "a7a1edfbccb25bddb31014c650df29d200bcebb894f2711b8d0311c4c5827790",
+      "bytes": 1082
+    },
+    {
+      "path": "notices/receita-simples-LICENSE",
+      "sha256": "a7a1edfbccb25bddb31014c650df29d200bcebb894f2711b8d0311c4c5827790",
+      "bytes": 1082
+    },
+    {
+      "path": "patches/regular.patch",
+      "sha256": "a51459ae88bfe210e33d7682c01223a42b99fa8cf9b8560b9614c1fb64c3b6e0",
+      "bytes": 321
+    },
+    {
+      "path": "patches/simples.patch",
+      "sha256": "313b4a9c058ab1d9f45f05aaf6df738082732109c7da5a8bda39fb1d0f3abb82",
+      "bytes": 473
+    },
+    {
+      "path": "README.md",
+      "sha256": "5eda0b7cef6ad4767c653bd687e6da0d9c7261c94074120c7f5130610d10de01",
+      "bytes": 5977
+    },
+    {
+      "path": "runtime/health.mjs",
+      "sha256": "5020ecc827f4fbeb2d5cc036eaf8480ad0e3bb5e60f00d382c39a17fe4dcbe67",
+      "bytes": 188
+    },
+    {
+      "path": "runtime/supervisor.mjs",
+      "sha256": "c9d0a78014dbab3f7d5d1ac085ebb40ee50b008569e40c1a0acddf1cb867a0e7",
+      "bytes": 5042
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "bc7280a21b88bc7abc239b8074ab437d8af9f8f8d858a55854d0c681ae748e81",
+      "bytes": 1988
+    },
+    {
+      "path": "upstream-lock.json",
+      "sha256": "f30f7d0a40dda535d804e9d6c5ada7f506e42de540edfd10b7bf720a87c8fa27",
+      "bytes": 401
+    }
+  ],
+  "secretPatternScan": "passed; n\u00e3o substitui revis\u00e3o humana",
+  "excluded": [
+    "frontend",
+    "backups",
+    "reports",
+    "visitor data",
+    "credentials",
+    "JARs",
+    "SQLite",
+    "node_modules",
+    "tests",
+    "history from other repositories"
+  ]
+}

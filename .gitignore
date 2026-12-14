@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+output/
+evidence/
+*.log
+*.jar
+*.db
+*.zip
+*.bundle
+secrets/
+runtime-state/
+__pycache__/
+*.pyc

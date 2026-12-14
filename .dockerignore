@@ -1,0 +1,13 @@
+.git
+node_modules
+**/node_modules
+.env*
+!*.example
+*.log
+evidence
+tests
+output
+*.zip
+*.bundle
+**/__pycache__
+**/*.pyc

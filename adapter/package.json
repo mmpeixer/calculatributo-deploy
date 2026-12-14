@@ -1,0 +1,9 @@
+{
+  "name":"calculatributo-deploy-backend",
+  "version":"0.3.1",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=24.13.0"},
+  "scripts":{"start":"node server/index.ts"},
+  "dependencies":{"fastify":"5.12.9","@fastify/static":"11.0.0","@fastify/rate-limit":"11.3.0","zod":"4.6.7"}
+}

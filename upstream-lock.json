@@ -1,0 +1,13 @@
+{
+  "captured": "2026-12-13",
+  "regular": {
+    "commit": "0d4b073da96db8d015e50736d1552bbc7623224e",
+    "version": "1.7.3",
+    "url": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular.git"
+  },
+  "simples": {
+    "commit": "a926d5a76095ac0295a6612a9a54db7ffead2396",
+    "version": "1.0.2",
+    "url": "https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional.git"
+  }
+}
